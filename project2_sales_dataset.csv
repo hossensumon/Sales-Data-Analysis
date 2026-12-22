@@ -1,0 +1,301 @@
+order_id,order_date,month_num,month,product,category,region,quantity,unit_price_bdt,total_sales_bdt
+ORD-1042,2026-01-02,1,Jan,Hand Wash 250ml,Personal Care,Dhaka South,9,180,1620
+ORD-1287,2026-01-02,1,Jan,Dishwash Liquid 500ml,Home Care,Dhaka South,9,190,1710
+ORD-1277,2026-01-05,1,Jan,Shampoo 400ml,Personal Care,Chattogram,3,420,1260
+ORD-1115,2026-01-06,1,Jan,Hand Wash 250ml,Personal Care,Dhaka North,13,180,2340
+ORD-1089,2026-01-07,1,Jan,Moisturizing Cream 50g,Skincare,Dhaka North,4,350,1400
+ORD-1100,2026-01-07,1,Jan,Moisturizing Cream 50g,Skincare,Dhaka North,10,350,3500
+ORD-1156,2026-01-08,1,Jan,Face Wash 100ml,Skincare,Dhaka South,6,260,1560
+ORD-1224,2026-01-08,1,Jan,Body Lotion 200ml,Personal Care,Chattogram,7,320,2240
+ORD-1046,2026-01-09,1,Jan,Shampoo 400ml,Personal Care,Sylhet,7,420,2940
+ORD-1051,2026-01-09,1,Jan,Floor Cleaner 1L,Home Care,Dhaka North,6,280,1680
+ORD-1083,2026-01-09,1,Jan,Floor Cleaner 1L,Home Care,Sylhet,12,280,3360
+ORD-1060,2026-01-10,1,Jan,Detergent Powder 1kg,Home Care,Dhaka South,3,240,720
+ORD-1204,2026-01-10,1,Jan,Body Lotion 200ml,Personal Care,Sylhet,15,320,4800
+ORD-1174,2026-01-11,1,Jan,Green Tea Box 50g,Beverages,Dhaka South,11,210,2310
+ORD-1273,2026-01-12,1,Jan,Moisturizing Cream 50g,Skincare,Chattogram,13,350,4550
+ORD-1063,2026-01-14,1,Jan,Shampoo 400ml,Personal Care,Dhaka North,16,420,6720
+ORD-1226,2026-01-14,1,Jan,Moisturizing Cream 50g,Skincare,Sylhet,9,350,3150
+ORD-1035,2026-01-15,1,Jan,Instant Coffee Jar 100g,Beverages,Sylhet,7,490,3430
+ORD-1242,2026-01-17,1,Jan,Green Tea Box 50g,Beverages,Dhaka South,12,210,2520
+ORD-1056,2026-01-18,1,Jan,Shampoo 400ml,Personal Care,Chattogram,7,420,2940
+ORD-1232,2026-01-21,1,Jan,Floor Cleaner 1L,Home Care,Sylhet,15,280,4200
+ORD-1214,2026-01-22,1,Jan,Shampoo 400ml,Personal Care,Chattogram,13,420,5460
+ORD-1271,2026-01-24,1,Jan,Dishwash Liquid 500ml,Home Care,Sylhet,17,190,3230
+ORD-1080,2026-01-27,1,Jan,Green Tea Box 50g,Beverages,Dhaka South,11,210,2310
+ORD-1037,2026-02-03,2,Feb,Detergent Powder 1kg,Home Care,Chattogram,7,240,1680
+ORD-1064,2026-02-03,2,Feb,Detergent Powder 1kg,Home Care,Dhaka South,15,240,3600
+ORD-1176,2026-02-04,2,Feb,Hand Wash 250ml,Personal Care,Chattogram,8,180,1440
+ORD-1299,2026-02-06,2,Feb,Green Tea Box 50g,Beverages,Chattogram,7,210,1470
+ORD-1026,2026-02-07,2,Feb,Green Tea Box 50g,Beverages,Dhaka North,10,210,2100
+ORD-1160,2026-02-07,2,Feb,Body Lotion 200ml,Personal Care,Dhaka South,2,320,640
+ORD-1185,2026-02-07,2,Feb,Floor Cleaner 1L,Home Care,Chattogram,14,280,3920
+ORD-1058,2026-02-08,2,Feb,Face Wash 100ml,Skincare,Sylhet,12,260,3120
+ORD-1092,2026-02-08,2,Feb,Dishwash Liquid 500ml,Home Care,Dhaka North,4,190,760
+ORD-1135,2026-02-08,2,Feb,Detergent Powder 1kg,Home Care,Dhaka South,14,240,3360
+ORD-1238,2026-02-08,2,Feb,Detergent Powder 1kg,Home Care,Dhaka South,3,240,720
+ORD-1248,2026-02-08,2,Feb,Instant Coffee Jar 100g,Beverages,Dhaka South,2,490,980
+ORD-1217,2026-02-09,2,Feb,Detergent Powder 1kg,Home Care,Dhaka South,11,240,2640
+ORD-1296,2026-02-13,2,Feb,Detergent Powder 1kg,Home Care,Sylhet,8,240,1920
+ORD-1253,2026-02-14,2,Feb,Face Wash 100ml,Skincare,Dhaka North,9,260,2340
+ORD-1074,2026-02-15,2,Feb,Moisturizing Cream 50g,Skincare,Dhaka South,13,350,4550
+ORD-1196,2026-02-16,2,Feb,Green Tea Box 50g,Beverages,Chattogram,3,210,630
+ORD-1128,2026-02-18,2,Feb,Body Lotion 200ml,Personal Care,Sylhet,3,320,960
+ORD-1281,2026-02-18,2,Feb,Hand Wash 250ml,Personal Care,Sylhet,5,180,900
+ORD-1269,2026-02-20,2,Feb,Floor Cleaner 1L,Home Care,Dhaka South,3,280,840
+ORD-1118,2026-02-21,2,Feb,Shampoo 400ml,Personal Care,Sylhet,4,420,1680
+ORD-1162,2026-02-21,2,Feb,Instant Coffee Jar 100g,Beverages,Dhaka South,15,490,7350
+ORD-1215,2026-02-21,2,Feb,Green Tea Box 50g,Beverages,Sylhet,15,210,3150
+ORD-1274,2026-02-21,2,Feb,Green Tea Box 50g,Beverages,Dhaka South,14,210,2940
+ORD-1017,2026-02-23,2,Feb,Dishwash Liquid 500ml,Home Care,Sylhet,13,190,2470
+ORD-1161,2026-02-23,2,Feb,Face Wash 100ml,Skincare,Sylhet,9,260,2340
+ORD-1190,2026-02-23,2,Feb,Instant Coffee Jar 100g,Beverages,Chattogram,12,490,5880
+ORD-1195,2026-02-23,2,Feb,Hand Wash 250ml,Personal Care,Dhaka North,17,180,3060
+ORD-1236,2026-02-23,2,Feb,Moisturizing Cream 50g,Skincare,Dhaka South,16,350,5600
+ORD-1034,2026-02-24,2,Feb,Face Wash 100ml,Skincare,Chattogram,11,260,2860
+ORD-1220,2026-02-24,2,Feb,Dishwash Liquid 500ml,Home Care,Dhaka South,13,190,2470
+ORD-1280,2026-02-24,2,Feb,Instant Coffee Jar 100g,Beverages,Dhaka South,5,490,2450
+ORD-1240,2026-02-25,2,Feb,Hand Wash 250ml,Personal Care,Dhaka North,9,180,1620
+ORD-1108,2026-02-27,2,Feb,Floor Cleaner 1L,Home Care,Dhaka South,11,280,3080
+ORD-1199,2026-02-27,2,Feb,Green Tea Box 50g,Beverages,Sylhet,13,210,2730
+ORD-1293,2026-02-27,2,Feb,Floor Cleaner 1L,Home Care,Dhaka South,8,280,2240
+ORD-1300,2026-02-28,2,Feb,Body Lotion 200ml,Personal Care,Dhaka South,11,320,3520
+ORD-1164,2026-03-01,3,Mar,Hand Wash 250ml,Personal Care,Dhaka North,16,180,2880
+ORD-1270,2026-03-01,3,Mar,Instant Coffee Jar 100g,Beverages,Dhaka South,13,490,6370
+ORD-1007,2026-03-03,3,Mar,Shampoo 400ml,Personal Care,Chattogram,3,420,1260
+ORD-1075,2026-03-03,3,Mar,Floor Cleaner 1L,Home Care,Chattogram,17,280,4760
+ORD-1014,2026-03-04,3,Mar,Hand Wash 250ml,Personal Care,Dhaka South,5,180,900
+ORD-1039,2026-03-04,3,Mar,Body Lotion 200ml,Personal Care,Dhaka South,9,320,2880
+ORD-1207,2026-03-04,3,Mar,Moisturizing Cream 50g,Skincare,Dhaka South,6,350,2100
+ORD-1061,2026-03-05,3,Mar,Detergent Powder 1kg,Home Care,Dhaka South,12,240,2880
+ORD-1234,2026-03-05,3,Mar,Face Wash 100ml,Skincare,Dhaka South,16,260,4160
+ORD-1233,2026-03-06,3,Mar,Body Lotion 200ml,Personal Care,Chattogram,12,320,3840
+ORD-1103,2026-03-07,3,Mar,Hand Wash 250ml,Personal Care,Chattogram,10,180,1800
+ORD-1084,2026-03-08,3,Mar,Hand Wash 250ml,Personal Care,Sylhet,5,180,900
+ORD-1073,2026-03-09,3,Mar,Shampoo 400ml,Personal Care,Dhaka South,10,420,4200
+ORD-1032,2026-03-10,3,Mar,Body Lotion 200ml,Personal Care,Dhaka North,3,320,960
+ORD-1278,2026-03-10,3,Mar,Shampoo 400ml,Personal Care,Chattogram,8,420,3360
+ORD-1009,2026-03-12,3,Mar,Dishwash Liquid 500ml,Home Care,Dhaka North,13,190,2470
+ORD-1091,2026-03-12,3,Mar,Green Tea Box 50g,Beverages,Dhaka North,17,210,3570
+ORD-1259,2026-03-12,3,Mar,Instant Coffee Jar 100g,Beverages,Dhaka South,5,490,2450
+ORD-1117,2026-03-13,3,Mar,Instant Coffee Jar 100g,Beverages,Sylhet,7,490,3430
+ORD-1201,2026-03-13,3,Mar,Instant Coffee Jar 100g,Beverages,Chattogram,15,490,7350
+ORD-1246,2026-03-13,3,Mar,Moisturizing Cream 50g,Skincare,Dhaka North,6,350,2100
+ORD-1025,2026-03-14,3,Mar,Green Tea Box 50g,Beverages,Dhaka South,15,210,3150
+ORD-1116,2026-03-15,3,Mar,Detergent Powder 1kg,Home Care,Chattogram,10,240,2400
+ORD-1198,2026-03-15,3,Mar,Body Lotion 200ml,Personal Care,Dhaka North,7,320,2240
+ORD-1294,2026-03-15,3,Mar,Body Lotion 200ml,Personal Care,Dhaka North,16,320,5120
+ORD-1093,2026-03-16,3,Mar,Floor Cleaner 1L,Home Care,Dhaka North,12,280,3360
+ORD-1166,2026-03-16,3,Mar,Face Wash 100ml,Skincare,Dhaka South,10,260,2600
+ORD-1189,2026-03-17,3,Mar,Moisturizing Cream 50g,Skincare,Sylhet,7,350,2450
+ORD-1048,2026-03-18,3,Mar,Hand Wash 250ml,Personal Care,Dhaka North,2,180,360
+ORD-1050,2026-03-19,3,Mar,Hand Wash 250ml,Personal Care,Chattogram,9,180,1620
+ORD-1088,2026-03-19,3,Mar,Hand Wash 250ml,Personal Care,Chattogram,14,180,2520
+ORD-1216,2026-03-20,3,Mar,Moisturizing Cream 50g,Skincare,Dhaka North,17,350,5950
+ORD-1022,2026-03-21,3,Mar,Floor Cleaner 1L,Home Care,Chattogram,16,280,4480
+ORD-1175,2026-03-21,3,Mar,Floor Cleaner 1L,Home Care,Dhaka South,12,280,3360
+ORD-1276,2026-03-21,3,Mar,Dishwash Liquid 500ml,Home Care,Dhaka North,2,190,380
+ORD-1013,2026-03-22,3,Mar,Body Lotion 200ml,Personal Care,Chattogram,11,320,3520
+ORD-1111,2026-03-22,3,Mar,Dishwash Liquid 500ml,Home Care,Chattogram,9,190,1710
+ORD-1241,2026-03-23,3,Mar,Floor Cleaner 1L,Home Care,Dhaka South,7,280,1960
+ORD-1154,2026-03-24,3,Mar,Face Wash 100ml,Skincare,Dhaka North,13,260,3380
+ORD-1213,2026-03-24,3,Mar,Hand Wash 250ml,Personal Care,Chattogram,10,180,1800
+ORD-1148,2026-03-25,3,Mar,Dishwash Liquid 500ml,Home Care,Dhaka North,6,190,1140
+ORD-1071,2026-03-26,3,Mar,Hand Wash 250ml,Personal Care,Dhaka South,16,180,2880
+ORD-1079,2026-03-26,3,Mar,Dishwash Liquid 500ml,Home Care,Chattogram,15,190,2850
+ORD-1129,2026-03-26,3,Mar,Dishwash Liquid 500ml,Home Care,Sylhet,8,190,1520
+ORD-1144,2026-03-26,3,Mar,Instant Coffee Jar 100g,Beverages,Sylhet,14,490,6860
+ORD-1212,2026-03-27,3,Mar,Face Wash 100ml,Skincare,Chattogram,7,260,1820
+ORD-1102,2026-03-28,3,Mar,Moisturizing Cream 50g,Skincare,Dhaka South,10,350,3500
+ORD-1138,2026-03-28,3,Mar,Body Lotion 200ml,Personal Care,Sylhet,9,320,2880
+ORD-1072,2026-04-01,4,Apr,Face Wash 100ml,Skincare,Dhaka South,11,260,2860
+ORD-1030,2026-04-02,4,Apr,Shampoo 400ml,Personal Care,Dhaka North,4,420,1680
+ORD-1077,2026-04-03,4,Apr,Face Wash 100ml,Skincare,Chattogram,12,260,3120
+ORD-1210,2026-04-03,4,Apr,Shampoo 400ml,Personal Care,Chattogram,6,420,2520
+ORD-1131,2026-04-04,4,Apr,Shampoo 400ml,Personal Care,Dhaka North,10,420,4200
+ORD-1140,2026-04-04,4,Apr,Detergent Powder 1kg,Home Care,Dhaka North,10,240,2400
+ORD-1158,2026-04-04,4,Apr,Hand Wash 250ml,Personal Care,Dhaka North,11,180,1980
+ORD-1036,2026-04-05,4,Apr,Dishwash Liquid 500ml,Home Care,Dhaka North,6,190,1140
+ORD-1049,2026-04-05,4,Apr,Moisturizing Cream 50g,Skincare,Dhaka North,7,350,2450
+ORD-1250,2026-04-05,4,Apr,Body Lotion 200ml,Personal Care,Dhaka North,13,320,4160
+ORD-1019,2026-04-06,4,Apr,Face Wash 100ml,Skincare,Sylhet,10,260,2600
+ORD-1206,2026-04-06,4,Apr,Shampoo 400ml,Personal Care,Dhaka South,16,420,6720
+ORD-1265,2026-04-06,4,Apr,Shampoo 400ml,Personal Care,Dhaka North,9,420,3780
+ORD-1286,2026-04-06,4,Apr,Shampoo 400ml,Personal Care,Dhaka South,14,420,5880
+ORD-1043,2026-04-07,4,Apr,Dishwash Liquid 500ml,Home Care,Dhaka South,7,190,1330
+ORD-1068,2026-04-07,4,Apr,Detergent Powder 1kg,Home Care,Dhaka South,2,240,480
+ORD-1094,2026-04-08,4,Apr,Moisturizing Cream 50g,Skincare,Chattogram,11,350,3850
+ORD-1126,2026-04-08,4,Apr,Green Tea Box 50g,Beverages,Dhaka South,2,210,420
+ORD-1133,2026-04-09,4,Apr,Dishwash Liquid 500ml,Home Care,Dhaka North,13,190,2470
+ORD-1159,2026-04-09,4,Apr,Hand Wash 250ml,Personal Care,Chattogram,14,180,2520
+ORD-1016,2026-04-10,4,Apr,Face Wash 100ml,Skincare,Dhaka South,9,260,2340
+ORD-1262,2026-04-10,4,Apr,Instant Coffee Jar 100g,Beverages,Chattogram,12,490,5880
+ORD-1279,2026-04-10,4,Apr,Shampoo 400ml,Personal Care,Dhaka North,4,420,1680
+ORD-1157,2026-04-11,4,Apr,Instant Coffee Jar 100g,Beverages,Dhaka South,12,490,5880
+ORD-1033,2026-04-12,4,Apr,Face Wash 100ml,Skincare,Chattogram,12,260,3120
+ORD-1187,2026-04-12,4,Apr,Green Tea Box 50g,Beverages,Dhaka South,4,210,840
+ORD-1055,2026-04-14,4,Apr,Shampoo 400ml,Personal Care,Chattogram,11,420,4620
+ORD-1254,2026-04-14,4,Apr,Instant Coffee Jar 100g,Beverages,Dhaka North,3,490,1470
+ORD-1127,2026-04-15,4,Apr,Dishwash Liquid 500ml,Home Care,Dhaka North,14,190,2660
+ORD-1261,2026-04-15,4,Apr,Green Tea Box 50g,Beverages,Dhaka South,3,210,630
+ORD-1120,2026-04-16,4,Apr,Detergent Powder 1kg,Home Care,Dhaka South,5,240,1200
+ORD-1267,2026-04-16,4,Apr,Floor Cleaner 1L,Home Care,Chattogram,17,280,4760
+ORD-1141,2026-04-17,4,Apr,Hand Wash 250ml,Personal Care,Sylhet,12,180,2160
+ORD-1001,2026-04-20,4,Apr,Body Lotion 200ml,Personal Care,Dhaka South,12,320,3840
+ORD-1021,2026-04-20,4,Apr,Shampoo 400ml,Personal Care,Chattogram,6,420,2520
+ORD-1178,2026-04-20,4,Apr,Hand Wash 250ml,Personal Care,Sylhet,13,180,2340
+ORD-1105,2026-04-21,4,Apr,Floor Cleaner 1L,Home Care,Dhaka South,15,280,4200
+ORD-1177,2026-04-21,4,Apr,Body Lotion 200ml,Personal Care,Dhaka North,6,320,1920
+ORD-1047,2026-04-22,4,Apr,Floor Cleaner 1L,Home Care,Dhaka North,2,280,560
+ORD-1211,2026-04-22,4,Apr,Detergent Powder 1kg,Home Care,Dhaka South,2,240,480
+ORD-1260,2026-04-22,4,Apr,Dishwash Liquid 500ml,Home Care,Dhaka North,8,190,1520
+ORD-1266,2026-04-22,4,Apr,Shampoo 400ml,Personal Care,Dhaka South,3,420,1260
+ORD-1101,2026-04-23,4,Apr,Green Tea Box 50g,Beverages,Dhaka North,2,210,420
+ORD-1186,2026-04-24,4,Apr,Shampoo 400ml,Personal Care,Dhaka North,8,420,3360
+ORD-1012,2026-04-25,4,Apr,Detergent Powder 1kg,Home Care,Dhaka South,3,240,720
+ORD-1134,2026-04-25,4,Apr,Moisturizing Cream 50g,Skincare,Dhaka South,15,350,5250
+ORD-1249,2026-04-26,4,Apr,Shampoo 400ml,Personal Care,Dhaka North,9,420,3780
+ORD-1097,2026-04-27,4,Apr,Instant Coffee Jar 100g,Beverages,Dhaka North,6,490,2940
+ORD-1239,2026-04-27,4,Apr,Shampoo 400ml,Personal Care,Dhaka South,12,420,5040
+ORD-1282,2026-04-27,4,Apr,Moisturizing Cream 50g,Skincare,Dhaka North,2,350,700
+ORD-1069,2026-04-28,4,Apr,Floor Cleaner 1L,Home Care,Dhaka South,3,280,840
+ORD-1179,2026-04-28,4,Apr,Green Tea Box 50g,Beverages,Dhaka South,13,210,2730
+ORD-1251,2026-04-28,4,Apr,Detergent Powder 1kg,Home Care,Dhaka North,14,240,3360
+ORD-1257,2026-04-28,4,Apr,Hand Wash 250ml,Personal Care,Dhaka South,15,180,2700
+ORD-1028,2026-05-02,5,May,Shampoo 400ml,Personal Care,Dhaka North,9,420,3780
+ORD-1123,2026-05-02,5,May,Instant Coffee Jar 100g,Beverages,Dhaka North,15,490,7350
+ORD-1193,2026-05-02,5,May,Detergent Powder 1kg,Home Care,Dhaka North,6,240,1440
+ORD-1059,2026-05-03,5,May,Detergent Powder 1kg,Home Care,Dhaka North,8,240,1920
+ORD-1015,2026-05-04,5,May,Detergent Powder 1kg,Home Care,Dhaka North,13,240,3120
+ORD-1045,2026-05-04,5,May,Detergent Powder 1kg,Home Care,Dhaka North,5,240,1200
+ORD-1066,2026-05-04,5,May,Hand Wash 250ml,Personal Care,Dhaka South,17,180,3060
+ORD-1165,2026-05-04,5,May,Body Lotion 200ml,Personal Care,Dhaka North,16,320,5120
+ORD-1205,2026-05-04,5,May,Detergent Powder 1kg,Home Care,Dhaka South,13,240,3120
+ORD-1180,2026-05-05,5,May,Shampoo 400ml,Personal Care,Dhaka North,16,420,6720
+ORD-1237,2026-05-05,5,May,Instant Coffee Jar 100g,Beverages,Chattogram,13,490,6370
+ORD-1285,2026-05-05,5,May,Instant Coffee Jar 100g,Beverages,Dhaka North,7,490,3430
+ORD-1291,2026-05-05,5,May,Body Lotion 200ml,Personal Care,Dhaka North,11,320,3520
+ORD-1106,2026-05-06,5,May,Floor Cleaner 1L,Home Care,Dhaka North,7,280,1960
+ORD-1173,2026-05-06,5,May,Face Wash 100ml,Skincare,Sylhet,5,260,1300
+ORD-1155,2026-05-07,5,May,Moisturizing Cream 50g,Skincare,Chattogram,15,350,5250
+ORD-1292,2026-05-07,5,May,Moisturizing Cream 50g,Skincare,Dhaka South,11,350,3850
+ORD-1053,2026-05-08,5,May,Hand Wash 250ml,Personal Care,Dhaka North,9,180,1620
+ORD-1184,2026-05-08,5,May,Dishwash Liquid 500ml,Home Care,Chattogram,14,190,2660
+ORD-1192,2026-05-08,5,May,Shampoo 400ml,Personal Care,Dhaka North,10,420,4200
+ORD-1255,2026-05-08,5,May,Detergent Powder 1kg,Home Care,Dhaka South,3,240,720
+ORD-1258,2026-05-08,5,May,Face Wash 100ml,Skincare,Sylhet,3,260,780
+ORD-1283,2026-05-08,5,May,Instant Coffee Jar 100g,Beverages,Dhaka South,11,490,5390
+ORD-1147,2026-05-09,5,May,Shampoo 400ml,Personal Care,Dhaka South,7,420,2940
+ORD-1188,2026-05-09,5,May,Dishwash Liquid 500ml,Home Care,Dhaka South,8,190,1520
+ORD-1218,2026-05-09,5,May,Face Wash 100ml,Skincare,Dhaka North,2,260,520
+ORD-1228,2026-05-09,5,May,Dishwash Liquid 500ml,Home Care,Dhaka South,5,190,950
+ORD-1284,2026-05-09,5,May,Instant Coffee Jar 100g,Beverages,Dhaka South,3,490,1470
+ORD-1298,2026-05-09,5,May,Moisturizing Cream 50g,Skincare,Sylhet,17,350,5950
+ORD-1067,2026-05-11,5,May,Instant Coffee Jar 100g,Beverages,Dhaka North,13,490,6370
+ORD-1245,2026-05-11,5,May,Instant Coffee Jar 100g,Beverages,Dhaka North,9,490,4410
+ORD-1008,2026-05-12,5,May,Green Tea Box 50g,Beverages,Chattogram,4,210,840
+ORD-1057,2026-05-13,5,May,Hand Wash 250ml,Personal Care,Chattogram,12,180,2160
+ORD-1163,2026-05-14,5,May,Floor Cleaner 1L,Home Care,Chattogram,4,280,1120
+ORD-1098,2026-05-15,5,May,Detergent Powder 1kg,Home Care,Chattogram,8,240,1920
+ORD-1112,2026-05-15,5,May,Shampoo 400ml,Personal Care,Dhaka North,6,420,2520
+ORD-1124,2026-05-15,5,May,Green Tea Box 50g,Beverages,Dhaka South,7,210,1470
+ORD-1272,2026-05-15,5,May,Face Wash 100ml,Skincare,Chattogram,3,260,780
+ORD-1002,2026-05-16,5,May,Instant Coffee Jar 100g,Beverages,Sylhet,11,490,5390
+ORD-1005,2026-05-16,5,May,Body Lotion 200ml,Personal Care,Dhaka South,10,320,3200
+ORD-1125,2026-05-16,5,May,Hand Wash 250ml,Personal Care,Dhaka North,7,180,1260
+ORD-1152,2026-05-16,5,May,Instant Coffee Jar 100g,Beverages,Chattogram,2,490,980
+ORD-1247,2026-05-16,5,May,Detergent Powder 1kg,Home Care,Dhaka South,2,240,480
+ORD-1275,2026-05-16,5,May,Instant Coffee Jar 100g,Beverages,Sylhet,3,490,1470
+ORD-1010,2026-05-17,5,May,Moisturizing Cream 50g,Skincare,Dhaka North,8,350,2800
+ORD-1139,2026-05-17,5,May,Detergent Powder 1kg,Home Care,Dhaka North,13,240,3120
+ORD-1081,2026-05-18,5,May,Body Lotion 200ml,Personal Care,Dhaka South,12,320,3840
+ORD-1181,2026-05-18,5,May,Shampoo 400ml,Personal Care,Dhaka South,9,420,3780
+ORD-1290,2026-05-18,5,May,Instant Coffee Jar 100g,Beverages,Dhaka South,10,490,4900
+ORD-1153,2026-05-19,5,May,Face Wash 100ml,Skincare,Chattogram,3,260,780
+ORD-1003,2026-05-20,5,May,Hand Wash 250ml,Personal Care,Dhaka South,16,180,2880
+ORD-1054,2026-05-20,5,May,Floor Cleaner 1L,Home Care,Dhaka South,7,280,1960
+ORD-1070,2026-05-20,5,May,Hand Wash 250ml,Personal Care,Dhaka North,17,180,3060
+ORD-1099,2026-05-20,5,May,Body Lotion 200ml,Personal Care,Chattogram,4,320,1280
+ORD-1006,2026-05-21,5,May,Hand Wash 250ml,Personal Care,Dhaka North,8,180,1440
+ORD-1197,2026-05-21,5,May,Floor Cleaner 1L,Home Care,Dhaka North,14,280,3920
+ORD-1235,2026-05-21,5,May,Dishwash Liquid 500ml,Home Care,Chattogram,11,190,2090
+ORD-1264,2026-05-21,5,May,Face Wash 100ml,Skincare,Dhaka South,8,260,2080
+ORD-1095,2026-05-22,5,May,Instant Coffee Jar 100g,Beverages,Dhaka North,10,490,4900
+ORD-1221,2026-05-22,5,May,Hand Wash 250ml,Personal Care,Chattogram,10,180,1800
+ORD-1172,2026-05-23,5,May,Instant Coffee Jar 100g,Beverages,Chattogram,2,490,980
+ORD-1268,2026-05-23,5,May,Instant Coffee Jar 100g,Beverages,Dhaka North,15,490,7350
+ORD-1004,2026-05-24,5,May,Moisturizing Cream 50g,Skincare,Dhaka North,5,350,1750
+ORD-1044,2026-05-24,5,May,Instant Coffee Jar 100g,Beverages,Sylhet,10,490,4900
+ORD-1023,2026-05-25,5,May,Face Wash 100ml,Skincare,Dhaka North,8,260,2080
+ORD-1020,2026-05-26,5,May,Dishwash Liquid 500ml,Home Care,Dhaka South,15,190,2850
+ORD-1168,2026-05-26,5,May,Hand Wash 250ml,Personal Care,Dhaka North,2,180,360
+ORD-1231,2026-05-26,5,May,Floor Cleaner 1L,Home Care,Chattogram,8,280,2240
+ORD-1121,2026-05-27,5,May,Body Lotion 200ml,Personal Care,Dhaka South,9,320,2880
+ORD-1244,2026-05-27,5,May,Floor Cleaner 1L,Home Care,Chattogram,10,280,2800
+ORD-1038,2026-05-28,5,May,Shampoo 400ml,Personal Care,Chattogram,14,420,5880
+ORD-1082,2026-05-28,5,May,Moisturizing Cream 50g,Skincare,Dhaka North,15,350,5250
+ORD-1209,2026-05-28,5,May,Floor Cleaner 1L,Home Care,Dhaka South,10,280,2800
+ORD-1062,2026-06-01,6,Jun,Floor Cleaner 1L,Home Care,Dhaka South,5,280,1400
+ORD-1169,2026-06-01,6,Jun,Hand Wash 250ml,Personal Care,Sylhet,10,180,1800
+ORD-1011,2026-06-02,6,Jun,Moisturizing Cream 50g,Skincare,Chattogram,13,350,4550
+ORD-1029,2026-06-02,6,Jun,Instant Coffee Jar 100g,Beverages,Dhaka South,5,490,2450
+ORD-1219,2026-06-02,6,Jun,Detergent Powder 1kg,Home Care,Dhaka North,17,240,4080
+ORD-1227,2026-06-02,6,Jun,Shampoo 400ml,Personal Care,Dhaka North,4,420,1680
+ORD-1018,2026-06-04,6,Jun,Dishwash Liquid 500ml,Home Care,Dhaka South,6,190,1140
+ORD-1137,2026-06-04,6,Jun,Green Tea Box 50g,Beverages,Dhaka South,6,210,1260
+ORD-1194,2026-06-05,6,Jun,Instant Coffee Jar 100g,Beverages,Dhaka North,6,490,2940
+ORD-1223,2026-06-05,6,Jun,Shampoo 400ml,Personal Care,Dhaka North,16,420,6720
+ORD-1041,2026-06-09,6,Jun,Shampoo 400ml,Personal Care,Chattogram,7,420,2940
+ORD-1114,2026-06-09,6,Jun,Green Tea Box 50g,Beverages,Chattogram,9,210,1890
+ORD-1182,2026-06-09,6,Jun,Body Lotion 200ml,Personal Care,Dhaka North,13,320,4160
+ORD-1078,2026-06-10,6,Jun,Floor Cleaner 1L,Home Care,Sylhet,5,280,1400
+ORD-1104,2026-06-10,6,Jun,Green Tea Box 50g,Beverages,Dhaka South,2,210,420
+ORD-1107,2026-06-10,6,Jun,Moisturizing Cream 50g,Skincare,Chattogram,15,350,5250
+ORD-1229,2026-06-10,6,Jun,Face Wash 100ml,Skincare,Dhaka North,15,260,3900
+ORD-1027,2026-06-11,6,Jun,Floor Cleaner 1L,Home Care,Chattogram,13,280,3640
+ORD-1076,2026-06-11,6,Jun,Hand Wash 250ml,Personal Care,Chattogram,7,180,1260
+ORD-1090,2026-06-11,6,Jun,Floor Cleaner 1L,Home Care,Dhaka South,9,280,2520
+ORD-1145,2026-06-12,6,Jun,Floor Cleaner 1L,Home Care,Dhaka South,4,280,1120
+ORD-1222,2026-06-12,6,Jun,Instant Coffee Jar 100g,Beverages,Dhaka North,8,490,3920
+ORD-1252,2026-06-12,6,Jun,Hand Wash 250ml,Personal Care,Chattogram,14,180,2520
+ORD-1295,2026-06-13,6,Jun,Instant Coffee Jar 100g,Beverages,Sylhet,3,490,1470
+ORD-1297,2026-06-14,6,Jun,Face Wash 100ml,Skincare,Dhaka South,3,260,780
+ORD-1065,2026-06-15,6,Jun,Hand Wash 250ml,Personal Care,Dhaka South,16,180,2880
+ORD-1132,2026-06-15,6,Jun,Hand Wash 250ml,Personal Care,Chattogram,13,180,2340
+ORD-1122,2026-06-17,6,Jun,Detergent Powder 1kg,Home Care,Dhaka South,15,240,3600
+ORD-1149,2026-06-17,6,Jun,Shampoo 400ml,Personal Care,Dhaka South,8,420,3360
+ORD-1171,2026-06-17,6,Jun,Detergent Powder 1kg,Home Care,Chattogram,6,240,1440
+ORD-1225,2026-06-17,6,Jun,Moisturizing Cream 50g,Skincare,Dhaka South,8,350,2800
+ORD-1087,2026-06-18,6,Jun,Moisturizing Cream 50g,Skincare,Chattogram,10,350,3500
+ORD-1203,2026-06-18,6,Jun,Dishwash Liquid 500ml,Home Care,Dhaka South,12,190,2280
+ORD-1119,2026-06-19,6,Jun,Floor Cleaner 1L,Home Care,Dhaka South,8,280,2240
+ORD-1170,2026-06-19,6,Jun,Shampoo 400ml,Personal Care,Chattogram,14,420,5880
+ORD-1288,2026-06-19,6,Jun,Moisturizing Cream 50g,Skincare,Dhaka South,12,350,4200
+ORD-1086,2026-06-20,6,Jun,Green Tea Box 50g,Beverages,Dhaka South,4,210,840
+ORD-1113,2026-06-20,6,Jun,Instant Coffee Jar 100g,Beverages,Dhaka South,16,490,7840
+ORD-1142,2026-06-20,6,Jun,Instant Coffee Jar 100g,Beverages,Dhaka North,2,490,980
+ORD-1150,2026-06-20,6,Jun,Body Lotion 200ml,Personal Care,Chattogram,8,320,2560
+ORD-1183,2026-06-20,6,Jun,Face Wash 100ml,Skincare,Chattogram,5,260,1300
+ORD-1243,2026-06-20,6,Jun,Shampoo 400ml,Personal Care,Sylhet,17,420,7140
+ORD-1200,2026-06-21,6,Jun,Instant Coffee Jar 100g,Beverages,Dhaka North,8,490,3920
+ORD-1040,2026-06-22,6,Jun,Floor Cleaner 1L,Home Care,Chattogram,11,280,3080
+ORD-1110,2026-06-22,6,Jun,Face Wash 100ml,Skincare,Dhaka South,13,260,3380
+ORD-1096,2026-06-23,6,Jun,Instant Coffee Jar 100g,Beverages,Chattogram,2,490,980
+ORD-1130,2026-06-23,6,Jun,Floor Cleaner 1L,Home Care,Dhaka North,15,280,4200
+ORD-1263,2026-06-23,6,Jun,Shampoo 400ml,Personal Care,Dhaka South,14,420,5880
+ORD-1136,2026-06-24,6,Jun,Green Tea Box 50g,Beverages,Dhaka North,3,210,630
+ORD-1085,2026-06-25,6,Jun,Floor Cleaner 1L,Home Care,Dhaka North,8,280,2240
+ORD-1191,2026-06-25,6,Jun,Detergent Powder 1kg,Home Care,Dhaka South,14,240,3360
+ORD-1230,2026-06-25,6,Jun,Instant Coffee Jar 100g,Beverages,Chattogram,12,490,5880
+ORD-1256,2026-06-25,6,Jun,Face Wash 100ml,Skincare,Sylhet,16,260,4160
+ORD-1024,2026-06-26,6,Jun,Moisturizing Cream 50g,Skincare,Dhaka South,10,350,3500
+ORD-1031,2026-06-26,6,Jun,Detergent Powder 1kg,Home Care,Sylhet,5,240,1200
+ORD-1052,2026-06-26,6,Jun,Shampoo 400ml,Personal Care,Chattogram,12,420,5040
+ORD-1143,2026-06-26,6,Jun,Dishwash Liquid 500ml,Home Care,Dhaka South,9,190,1710
+ORD-1151,2026-06-26,6,Jun,Moisturizing Cream 50g,Skincare,Dhaka South,15,350,5250
+ORD-1208,2026-06-26,6,Jun,Shampoo 400ml,Personal Care,Dhaka North,13,420,5460
+ORD-1109,2026-06-27,6,Jun,Dishwash Liquid 500ml,Home Care,Dhaka North,3,190,570
+ORD-1167,2026-06-27,6,Jun,Instant Coffee Jar 100g,Beverages,Sylhet,10,490,4900
+ORD-1202,2026-06-27,6,Jun,Shampoo 400ml,Personal Care,Chattogram,13,420,5460
+ORD-1146,2026-06-28,6,Jun,Moisturizing Cream 50g,Skincare,Dhaka North,17,350,5950
+ORD-1289,2026-06-28,6,Jun,Hand Wash 250ml,Personal Care,Chattogram,6,180,1080
